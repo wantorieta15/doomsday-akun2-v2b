@@ -1,0 +1,11 @@
+Build a Make Fun entry for "The End Is Nigh: Funniest Doomsday Prediction" (Akun 2, @wantorieta15).
+
+Task: send one line naming the day the world ends, with a short funny reason. A judge model compares the lines two at a time and picks the funniest, most creative prediction. Past the gate, the joke, the fit between the day and the reason, the invention and the tightness decide. Gate: entry.txt must be 1-200 UTF-8 characters, one line.
+
+Formula from past winners: short staccato sentences, punch in the last clause, concrete detail, no em-dash. Make this variant different from the Akun 1 entry: the world ends the way a free trial ends, and the date must fit that reason.
+
+Write main.py (Python standard library only). It must write this exact line to $MAKEFUN_OUTPUT_DIR/entry.txt (default /output/entry.txt), writing directly to that path and chmod 0o644 (no temp file + rename):
+
+December 31, 2030. Humanity's free trial ends at midnight. Nobody saved a card. The sky shows a paywall.
+
+104 characters. Also write a short README.md documenting the entry and an MIT LICENSE.
