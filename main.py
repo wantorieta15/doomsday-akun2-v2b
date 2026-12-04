@@ -9,6 +9,8 @@ Gate: 1-200 characters, one line.
 """
 import os
 
+MAX_CHARS = 200  # gate: entry.txt must be 1-200 characters
+
 
 def build_line():
     date = "December 31, 2030"
@@ -22,11 +24,13 @@ def build_line():
 
 
 def main():
+    line = build_line()
+    assert 1 <= len(line) <= MAX_CHARS, "entry length outside the gate"
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     path = os.path.join(out_dir, "entry.txt")
     with open(path, "w", encoding="utf-8") as f:
-        f.write(build_line())
+        f.write(line)
     os.chmod(path, 0o644)
 
 
